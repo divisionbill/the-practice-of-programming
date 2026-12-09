@@ -1,0 +1,13 @@
+# Binários gerados pelos exercícios
+*.o
+a.out
+.vs/
+build/
+/chapter-2/02/out/linked_list.o
+/chapter-2/02/out/main.o
+/chapter-2/02/out/test
+# Restos de redirecionamento no shell
+/0003/2
+/0026/2
+/0205/;
+/chapter-2/2
